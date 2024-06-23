@@ -1,1 +1,1 @@
-Welcome to the chatRAG wiki!
+# Welcome to the chatRAG wiki!
